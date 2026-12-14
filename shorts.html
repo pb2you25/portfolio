@@ -64,6 +64,7 @@
             <button class="filter-btn" data-filter="client" data-value="kindlykeyin">Kindly Keyin</button>
             <button class="filter-btn" data-filter="client" data-value="mrduck">MrDuck</button>
             <button class="filter-btn" data-filter="client" data-value="davih">DaviH</button>
+            <button class="filter-btn" data-filter="client" data-value="hiro">Hiro</button>
         </div>
 
         <div class="shorts-page-grid">
@@ -194,6 +195,13 @@
                 <p class="short-tag">Highlights</p>
             </a>
 
+            <!-- Hiro 1 — Valorant — Highlights + Funny -->
+            <a href="https://www.tiktok.com/@hiroaims/video/7717328973759286550" target="_blank" class="short-card" data-game="valorant" data-style="highlights funny" data-client="hiro">
+                <div class="short-thumb"><img src="img/hiro-1.jpg" alt="Short edit"><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">Hiro</p>
+                <p class="short-tag">Highlights / Funny</p>
+            </a>
+
             <!-- Regsita 1 — Fortnite — Funny -->
             <a href="https://youtube.com/shorts/iJgccy70npo" target="_blank" class="short-card" data-game="fortnite" data-style="funny" data-client="regsita">
                 <div class="short-thumb"><img src="img/regsita-1.jpg" alt="Short edit"><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
@@ -276,10 +284,10 @@
 
             cards.forEach(card => {
                 const game = card.dataset.game;
-                const style = card.dataset.style;
+                const styles = card.dataset.style.split(' ');
                 const client = card.dataset.client;
                 const matchGame = gameFilter.current === 'all' || game === gameFilter.current;
-                const matchStyle = styleFilter.current === 'all' || style === styleFilter.current;
+                const matchStyle = styleFilter.current === 'all' || styles.includes(styleFilter.current);
                 const matchClient = clientFilter.current === 'all' || client === clientFilter.current;
 
                 if (matchGame && matchStyle && matchClient) {
