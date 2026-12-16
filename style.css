@@ -116,6 +116,7 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.2rem 
 
 /* Video Cards */
 .video-grid, .additional-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.video-grid { grid-template-columns: repeat(3, 1fr); }
 .video-card { position: relative; display: block; text-decoration: none; overflow: hidden; background: var(--surface); border: 1px solid rgba(65, 205, 216, 0.05); border-radius: var(--radius-lg); transition: all 0.5s var(--hover-ease); }
 .video-card:hover { border-color: rgba(65, 205, 216, 0.18); box-shadow: 0 8px 35px rgba(65, 205, 216, 0.1); transform: translateY(-3px); }
 .video-thumb { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: var(--background-secondary); }
