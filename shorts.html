@@ -30,7 +30,7 @@
         <a href="index.html" class="back-link">← Back to portfolio</a>
         <p class="section-label">Gaming — Short Form</p>
         <h2 class="section-title">All Shorts</h2>
-        <p class="section-desc">Filter by game or editing style.</p>
+        <p class="section-desc">Best-performing shorts first. Pick a filter or show all to see the rest.</p>
 
         <div class="filters">
             <span class="filters-label">Game</span>
@@ -67,67 +67,95 @@
         </div>
 
         <div class="shorts-page-grid">
-
-            <!-- Kindly Keyin 1 — Variety — Recuts -->
-            <a href="https://www.youtube.com/shorts/w3TwZuUIvdA" target="_blank" class="short-card" data-game="variety" data-style="recuts" data-client="kindlykeyin">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/w3TwZuUIvdA/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>3.2x outlier</strong><span>104K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">Kindly Keyin</p>
-                <p class="short-tag">Recuts</p>
-            </a>
-
-            <!-- Kindly Keyin 2 — Variety — Recuts -->
-            <a href="https://www.youtube.com/shorts/qcKnWe20srw" target="_blank" class="short-card" data-game="variety" data-style="recuts" data-client="kindlykeyin">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/qcKnWe20srw/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>6x outlier</strong><span>182K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">Kindly Keyin</p>
-                <p class="short-tag">Recuts</p>
-            </a>
-
+            <!-- data-top = shown before any filter is picked, strongest first -->
             <!-- Kindly Keyin 3 — Variety — Recuts -->
-            <a href="https://www.youtube.com/shorts/s2gp-FgcQxE" target="_blank" class="short-card" data-game="variety" data-style="recuts" data-client="kindlykeyin">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/s2gp-FgcQxE/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>24.5x outlier</strong><span>1.4M views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+            <a href="https://www.youtube.com/shorts/s2gp-FgcQxE" target="_blank" class="short-card" data-top data-game="variety" data-style="recuts" data-client="kindlykeyin">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/s2gp-FgcQxE/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>24.5x their usual</strong><span>1.4M views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">Kindly Keyin</p>
                 <p class="short-tag">Recuts</p>
             </a>
 
             <!-- MrDuck 1 — Minecraft — Highlights -->
-            <a href="https://youtube.com/shorts/WR0u1XyHiY8" target="_blank" class="short-card" data-game="minecraft" data-style="highlights" data-client="mrduck">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/WR0u1XyHiY8/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>20.6x outlier</strong><span>32K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+            <a href="https://youtube.com/shorts/WR0u1XyHiY8" target="_blank" class="short-card" data-top data-game="minecraft" data-style="highlights" data-client="mrduck">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/WR0u1XyHiY8/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>20.6x their usual</strong><span>32K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">MrDuck</p>
                 <p class="short-tag">Highlights</p>
             </a>
 
-            <!-- MrDuck 2 — Minecraft — Highlights -->
-            <a href="https://www.youtube.com/shorts/FFKovegkcUk" target="_blank" class="short-card" data-game="minecraft" data-style="highlights" data-client="mrduck">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/FFKovegkcUk/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>5.2x outlier</strong><span>6.8K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">MrDuck</p>
-                <p class="short-tag">Highlights</p>
+            <!-- Kindly Keyin 2 — Variety — Recuts -->
+            <a href="https://www.youtube.com/shorts/qcKnWe20srw" target="_blank" class="short-card" data-top data-game="variety" data-style="recuts" data-client="kindlykeyin">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/qcKnWe20srw/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>6x their usual</strong><span>182K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">Kindly Keyin</p>
+                <p class="short-tag">Recuts</p>
+            </a>
+
+            <!-- Kindly Keyin 1 — Variety — Recuts -->
+            <a href="https://www.youtube.com/shorts/w3TwZuUIvdA" target="_blank" class="short-card" data-top data-game="variety" data-style="recuts" data-client="kindlykeyin">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/w3TwZuUIvdA/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>3.2x their usual</strong><span>104K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">Kindly Keyin</p>
+                <p class="short-tag">Recuts</p>
             </a>
 
             <!-- Benjyfishy 1 — Fortnite — Recuts -->
-            <a href="https://www.tiktok.com/@benjyfishy/video/7657113976437869847" target="_blank" class="short-card" data-game="fortnite" data-style="recuts" data-client="benjyfishy">
+            <a href="https://www.tiktok.com/@benjyfishy/video/7657113976437869847" target="_blank" class="short-card" data-top data-game="fortnite" data-style="recuts" data-client="benjyfishy">
                 <div class="short-thumb"><img src="img/benjyfishy-1.jpg" alt="Short edit"><p class="result-badge"><span>215K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">Benjyfishy</p>
                 <p class="short-tag">Recuts</p>
             </a>
 
             <!-- Benjyfishy 2 — Valorant — Highlights -->
-            <a href="https://www.tiktok.com/@benjyfishy/video/7693642204333575446" target="_blank" class="short-card" data-game="valorant" data-style="highlights" data-client="benjyfishy">
+            <a href="https://www.tiktok.com/@benjyfishy/video/7693642204333575446" target="_blank" class="short-card" data-top data-game="valorant" data-style="highlights" data-client="benjyfishy">
                 <div class="short-thumb"><img src="img/benjyfishy-2.jpg" alt="Short edit"><p class="result-badge"><span>200K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">Benjyfishy</p>
                 <p class="short-tag">Highlights</p>
             </a>
 
             <!-- Benjyfishy 3 — Valorant — Highlights -->
-            <a href="https://www.tiktok.com/@benjyfishy/video/7695808484595567894" target="_blank" class="short-card" data-game="valorant" data-style="highlights" data-client="benjyfishy">
+            <a href="https://www.tiktok.com/@benjyfishy/video/7695808484595567894" target="_blank" class="short-card" data-top data-game="valorant" data-style="highlights" data-client="benjyfishy">
                 <div class="short-thumb"><img src="img/benjyfishy-3.jpg" alt="Short edit"><p class="result-badge"><span>182K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">Benjyfishy</p>
                 <p class="short-tag">Highlights</p>
             </a>
 
+            <!-- T3eny 3 — Fortnite — Educational -->
+            <a href="https://www.youtube.com/shorts/SgslJrRnRcw" target="_blank" class="short-card" data-top data-game="fortnite" data-style="educational" data-client="t3eny">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/SgslJrRnRcw/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>1.6x their usual</strong><span>83K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">T3eny</p>
+                <p class="short-tag">Educational</p>
+            </a>
+
+            <!-- T3eny 2 — Fortnite — Educational -->
+            <a href="https://www.youtube.com/shorts/pXWXqMBPqcU" target="_blank" class="short-card" data-top data-game="fortnite" data-style="educational" data-client="t3eny">
+                <div class="short-thumb"><img src="img/t3eny-2.jpg" alt="Short edit"><p class="result-badge"><strong>1.7x their usual</strong><span>82K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">T3eny</p>
+                <p class="short-tag">Educational</p>
+            </a>
+
             <!-- Benjyfishy 4 — Valorant — Highlights -->
-            <a href="https://www.tiktok.com/@benjyfishy/video/7700291942961122582" target="_blank" class="short-card" data-game="valorant" data-style="highlights" data-client="benjyfishy">
+            <a href="https://www.tiktok.com/@benjyfishy/video/7700291942961122582" target="_blank" class="short-card" data-top data-game="valorant" data-style="highlights" data-client="benjyfishy">
                 <div class="short-thumb"><img src="img/benjyfishy-4.jpg" alt="Short edit"><p class="result-badge"><span>75K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">Benjyfishy</p>
+                <p class="short-tag">Highlights</p>
+            </a>
+
+            <!-- DaviH 1 — Valorant — Highlights -->
+            <a href="https://www.tiktok.com/@davihix/video/7707353785848433953" target="_blank" class="short-card" data-top data-game="valorant" data-style="highlights" data-client="davih">
+                <div class="short-thumb"><img src="img/davih-1.jpg" alt="Short edit"><p class="result-badge"><span>52K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">DaviH</p>
+                <p class="short-tag">Highlights</p>
+            </a>
+
+            <!-- Tkzin 2 — Valorant — Highlights -->
+            <a href="https://www.tiktok.com/@tkzinvlr/video/7651688850842078485" target="_blank" class="short-card" data-top data-game="valorant" data-style="highlights" data-client="tkzin">
+                <div class="short-thumb"><img src="img/tkzin-2.jpg" alt="Short edit"><p class="result-badge"><span>51K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">tkzin</p>
+                <p class="short-tag">Highlights</p>
+            </a>
+
+            <!-- MrDuck 2 — Minecraft — Highlights -->
+            <a href="https://www.youtube.com/shorts/FFKovegkcUk" target="_blank" class="short-card" data-game="minecraft" data-style="highlights" data-client="mrduck">
+                <div class="short-thumb"><img src="https://img.youtube.com/vi/FFKovegkcUk/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>5.2x their usual</strong></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
+                <p class="short-client">MrDuck</p>
                 <p class="short-tag">Highlights</p>
             </a>
 
@@ -136,13 +164,6 @@
                 <div class="short-thumb"><img src="img/tkzin-1.jpg" alt="Short edit"><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
                 <p class="short-client">tkzin</p>
                 <p class="short-tag">Funny</p>
-            </a>
-
-            <!-- Tkzin 2 — Valorant — Highlights -->
-            <a href="https://www.tiktok.com/@tkzinvlr/video/7651688850842078485" target="_blank" class="short-card" data-game="valorant" data-style="highlights" data-client="tkzin">
-                <div class="short-thumb"><img src="img/tkzin-2.jpg" alt="Short edit"><p class="result-badge"><span>51K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">tkzin</p>
-                <p class="short-tag">Highlights</p>
             </a>
 
             <!-- Tkzin 3 — Valorant — Funny -->
@@ -187,13 +208,6 @@
                 <p class="short-tag">Funny</p>
             </a>
 
-            <!-- DaviH 1 — Valorant — Highlights -->
-            <a href="https://www.tiktok.com/@davihix/video/7707353785848433953" target="_blank" class="short-card" data-game="valorant" data-style="highlights" data-client="davih">
-                <div class="short-thumb"><img src="img/davih-1.jpg" alt="Short edit"><p class="result-badge"><span>52K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">DaviH</p>
-                <p class="short-tag">Highlights</p>
-            </a>
-
             <!-- Hiro 1 — Valorant — Highlights + Funny -->
             <a href="https://www.tiktok.com/@hiroaims/video/7717328973759286550" target="_blank" class="short-card" data-game="valorant" data-style="highlights funny" data-client="hiro">
                 <div class="short-thumb"><img src="img/hiro-1.jpg" alt="Short edit"><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
@@ -229,23 +243,10 @@
                 <p class="short-tag">Promo</p>
             </a>
 
-            <!-- T3eny 2 — Fortnite — Educational -->
-            <a href="https://www.youtube.com/shorts/pXWXqMBPqcU" target="_blank" class="short-card" data-game="fortnite" data-style="educational" data-client="t3eny">
-                <div class="short-thumb"><img src="img/t3eny-2.jpg" alt="Short edit"><p class="result-badge"><strong>1.7x outlier</strong><span>82K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">T3eny</p>
-                <p class="short-tag">Educational</p>
-            </a>
-
-            <!-- T3eny 3 — Fortnite — Educational -->
-            <a href="https://www.youtube.com/shorts/SgslJrRnRcw" target="_blank" class="short-card" data-game="fortnite" data-style="educational" data-client="t3eny">
-                <div class="short-thumb"><img src="https://img.youtube.com/vi/SgslJrRnRcw/hqdefault.jpg" alt="Short edit"><p class="result-badge"><strong>1.6x outlier</strong><span>83K views</span></p><div class="thumb-overlay"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div></div>
-                <p class="short-client">T3eny</p>
-                <p class="short-tag">Educational</p>
-            </a>
-
         </div>
 
         <p class="no-results" style="display:none; text-align:center; color: var(--text-secondary); font-family: 'Space Grotesk', sans-serif; padding: 3rem 0;">No shorts match those filters.</p>
+        <button class="btn btn-sm btn-outline show-all-btn">Show all shorts</button>
     </section>
 
     <footer>
@@ -277,7 +278,15 @@
             });
         });
 
+        let showAll = false;
+        const showAllBtn = document.querySelector('.show-all-btn');
+        showAllBtn.textContent = `Show all ${document.querySelectorAll('.shorts-page-grid .short-card').length} shorts`;
+        showAllBtn.addEventListener('click', () => { showAll = true; filterShorts(); });
+
         function filterShorts() {
+            // With no filter picked, only the best shorts (data-top) show until "Show all".
+            const noFilters = [gameFilter, styleFilter, clientFilter].every(f => f.current === 'all');
+            const topOnly = noFilters && !showAll;
             const cards = document.querySelectorAll('.shorts-page-grid .short-card');
             let visibleCount = 0;
 
@@ -289,7 +298,7 @@
                 const matchStyle = styleFilter.current === 'all' || styles.includes(styleFilter.current);
                 const matchClient = clientFilter.current === 'all' || client === clientFilter.current;
 
-                if (matchGame && matchStyle && matchClient) {
+                if (matchGame && matchStyle && matchClient && (!topOnly || 'top' in card.dataset)) {
                     card.style.display = '';
                     visibleCount++;
                 } else {
@@ -297,6 +306,7 @@
                 }
             });
 
+            showAllBtn.hidden = !topOnly;
             document.querySelector('.no-results').style.display = visibleCount === 0 ? '' : 'none';
         }
 
